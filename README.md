@@ -27,6 +27,4 @@ User-Centered Experience:
 
 Our solution transforms a traditionally frustrating and time-consuming process into a seamless experience, helping users confidently navigate the complex landscape of service options while ensuring they receive the best possible value for their specific needs.
 
-Configuration:
--API keys are read from environment variables, never from the code
--Copy .env.example to .env (git-ignored) and set ANTHROPIC_API_KEY, GEMINI_API_KEY, PERPLEXITY_API_KEY and FIRECRAWL_API_KEY
+
